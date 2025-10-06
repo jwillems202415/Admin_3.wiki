@@ -30,6 +30,8 @@ Now we will connect to jump server 2 using RDP as we are group n7.
 
 You should now be greeted with a RDP session, on a XFCE desktop, on the Jump server 2.
 
+<img alt="image" src="https://github.com/user-attachments/assets/3c419474-8c7a-4561-8ee6-42042942948e" />
+
 ### Connect to the Proxmox manager
 
 ℹ️ You can only access this page when inside the EPHEC.
@@ -42,7 +44,7 @@ https://hyp-02.lab.ephec-ti.be/
 
 You will be greeted by a form:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-16-20-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/a42ad929-dd13-41d0-81fe-ed2257974d3b" />
 
 ✔️ Enter the following details:
 
@@ -72,7 +74,7 @@ https://172.31.80.27/
 
 You will be greeted by this form:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-20-01-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/5ff7274c-4b21-43f4-8a0a-8f477a7cc6d9" />
 
 ✔️ Enter the following credentials:
 
@@ -94,23 +96,23 @@ You will be greeted by this form:
 
 ✔️ Creation of the new VLAN 70 to connect the Proxmox VMs to the internet:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-34-52-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/d3ef097a-48f2-4f3f-bce5-4d83a8dcbfe8" />
 
 ✔️ Assigning the new VLAN:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-39-19-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/3b5ade3c-a8b4-4bb7-8e0b-727a5c69761d" />
 
 ✔️ Giving the IP address `10.7.0.254/24` to this new interface:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-42-12-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/4f6faa1f-8d29-4e65-bf58-9c7a4e2dc585" />
 
 ✔️ Enable the interface:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-16-04-12-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/1c94a3a8-0135-45c6-9b1d-bf126e236174" />
 
 ✔️ Adding a new rule:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-16-05-42-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/73a4a268-9e6c-42f7-90b3-08a3e6a1707f" />
 
 ✔️ Testing the new firewall rule:
 
@@ -122,7 +124,7 @@ You will be greeted by this form:
    
    Result: ✅ OK
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-50-47-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/13b157ef-2468-4a24-b5a2-96eff1564786" />
 
 2. Reaching the internet:
    
@@ -133,7 +135,7 @@ You will be greeted by this form:
    
    Result: ✅ OK
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-15-53-38-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/5e3557b6-921b-41bc-a77b-295f87490952" />
 
 3. Validation of the VLAN configuration:
    
@@ -141,8 +143,9 @@ You will be greeted by this form:
 
 ✔️ Enabling a DHCP server on the interface `OPT2`:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-16-09-12-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/681dfac9-e3cb-4495-993e-f52c1740d9e8" />
 
 ℹ️ Note: pfSense has raised an alert stating that the ISC DHCP backend has reached end-of-life, and invited us to switch to a newer backend:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-06-16-02-14-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/0937201d-274a-4759-851a-abdd581f80f8" />
+
