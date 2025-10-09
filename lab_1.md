@@ -114,17 +114,17 @@ Sur le formulaire, entrer l'user, le mot de passe fourni et bien sélectionner �
 
 Aller dans ce menu pour changer le mot de passe :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-20-16-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/70968aba-e4cb-4994-bf24-c3058c4f0a7d" />
 
 Et enfin remplir le formulaire présenté.
 
 **Starting `fwns0701`**
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-20-44-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/245257f1-8391-45dd-b943-76247b617162" />
 
 **Identifying the MAC address of `fwns0701`**
 
-> Missing image here
+<img alt="image" src="https://github.com/user-attachments/assets/4e676389-ff9c-40d4-a4e4-559000d2d4dd" />
 
 The MAC address is `BC:24:11:8E:46:1B`.
 
@@ -132,44 +132,45 @@ The MAC address is `BC:24:11:8E:46:1B`.
 
 1) Setting the WAN interface:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-26-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/de8eda70-2baa-4d71-9595-a90e05bbb98f" />
+
 2. Configuring the interface:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-37-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/27c98641-4e5c-44a6-b701-5008324553f6" />
 
 3. Omitting the LAN interface for the installation process:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-46-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/eaed325d-e26d-44cc-bedd-dd92a66bf1e1" />
 
 4. Successful installation of pfSense:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-55-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/f8df10a7-91db-4327-98a7-e3e35a950efc" />
 
 5. Assigning the various interfaces:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-03-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/f0cb2988-9d17-4053-b2db-0fd06b86bf95" />
 
 6. Configuring the WAN interface (vtnet0):
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-10-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/2f69a7c4-ec0f-4994-8150-682af4d02b97" />
 
 7. Configuring the LAN interface (vtnet1):
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-17-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/ff82e89f-f169-4e78-8ce9-35d12a04d933" />
 
 **Accessing the GUI through the jump server 2**
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-24-47-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/aeb077c1-45d0-412c-88d6-5224eb2ff448" />
 
 **Configuring a second account for administration (good practice)**
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-44-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/5b3dcf56-7028-4134-b0e6-6d6903b0a1ae" />
 
 (We also changed the password of the default `admin` account → This latter can not be deleted)
 
 **Renaming the interfaces**
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-51-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/c29fe0da-772d-4087-a868-87cc85466b8c" />
 
 ### Configuration
 
