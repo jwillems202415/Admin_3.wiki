@@ -90,7 +90,86 @@ You will be greeted by this form:
 
 ℹ️ There is also an `admin` user, but this latter will not be used for safety reasons.
 
-## Installation of pfSense
+## pfSense
+
+### Installation
+
+#### Introduction
+
+**Changing the password of the user**
+
+User: (provided)
+
+Change the password of the user:
+
+```bash
+passwd <new password>
+```
+
+**First connection and password change**
+
+Aller sur [hyp-02 - Proxmox Virtual Environment](https://hyp-02.lab.ephec-ti.be/) (Si depuis la maison, d'abord se connecter sur un VDI de l'EPHEC)
+
+Sur le formulaire, entrer l'user, le mot de passe fourni et bien sélectionner « Proxmox VE authentication server ».
+
+Aller dans ce menu pour changer le mot de passe :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-20-16-image.png)
+
+Et enfin remplir le formulaire présenté.
+
+**Starting `fwns0701`**
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-20-44-image.png)
+
+**Identifying the MAC address of `fwns0701`**
+
+> Missing image here
+
+The MAC address is `BC:24:11:8E:46:1B`.
+
+**Installation and setup of pfSense**
+
+1) Setting the WAN interface:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-26-image.png)
+2. Configuring the interface:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-37-image.png)
+
+3. Omitting the LAN interface for the installation process:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-46-image.png)
+
+4. Successful installation of pfSense:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-22-55-image.png)
+
+5. Assigning the various interfaces:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-03-image.png)
+
+6. Configuring the WAN interface (vtnet0):
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-10-image.png)
+
+7. Configuring the LAN interface (vtnet1):
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-17-image.png)
+
+**Accessing the GUI through the jump server 2**
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-24-47-image.png)
+
+**Configuring a second account for administration (good practice)**
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-44-image.png)
+
+(We also changed the password of the default `admin` account → This latter can not be deleted)
+
+**Renaming the interfaces**
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-09-13-23-51-image.png)
 
 ### Configuration
 
