@@ -234,15 +234,15 @@ The MAC address is `BC:24:11:8E:46:1B`.
 
 1. Starting the `hyps0701` virtual machine:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-12-59-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/9f8c917f-5572-48e7-81f9-2615985cdd9b" />
 
 2. Targeted disk for the installation:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-14-59-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/ac5de09e-902e-4ec4-bf2b-44371da42a45" />
 
 3. Time zone and locale settings:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-16-17-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/e2afd464-8fab-4394-a101-6ba77af9a8d3" />
 
 4. Setting a user, password and contact mail address:
    
@@ -266,15 +266,15 @@ The MAC address is `BC:24:11:8E:46:1B`.
    
    The interface connected to stuMgm is `net0`, with the following MAC address: `BC:24:11:B9:1E:AF`.
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-31-38-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/78909b6d-df32-4340-84f1-6986ed9db56e" />
    
    Configuring the connectivity on the virtual machine:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-32-29-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/c4a6f1bd-3e46-430e-89bd-ad4ba1315bf2" />
 
 6. Successful installation:
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-36-01-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/02df3c93-48c1-4123-8fc1-a37a7eaa6dfb" />
 
 ### Connecting to the virtual machine
 
@@ -286,7 +286,7 @@ To connect to this virtual machine, a web browser should be opened and needs to 
 
 ℹ️ Please note that this address can only be reached from the jump server 2 RDP session.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-39-11-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b5f4338b-81bb-4fe2-8ab4-1d1c2bd09366" />
 
 Once presented with this form, the following credentials should be used:
 
