@@ -1,6 +1,6 @@
 # Admin_3 : Lab n°1
 
-# Connection to the infrastructure
+## I. Connection to the infrastructure
 
 ### Connect to the Jump server 2
 
@@ -36,7 +36,7 @@ You should now be greeted with a RDP session, on a XFCE desktop, on the Jump ser
 
 ℹ️ You can only access this page when inside the EPHEC.
 
-✔️ Open a web browser on the RDP session from the JS2 and go to:
+✔️ Open a web browser and go to:
 
 ```
 https://hyp-02.lab.ephec-ti.be/
@@ -90,7 +90,7 @@ You will be greeted by this form:
 
 ℹ️ There is also an `admin` user, but this latter will not be used for safety reasons.
 
-## pfSense
+## II. pfSense
 
 ### Installation
 
@@ -133,7 +133,6 @@ The MAC address is `BC:24:11:8E:46:1B`.
 1) Setting the WAN interface:
    
    <img alt="image" src="https://github.com/user-attachments/assets/de8eda70-2baa-4d71-9595-a90e05bbb98f" />
-
 2. Configuring the interface:
    
    <img alt="image" src="https://github.com/user-attachments/assets/27c98641-4e5c-44a6-b701-5008324553f6" />
@@ -228,4 +227,79 @@ The MAC address is `BC:24:11:8E:46:1B`.
 ℹ️ Note: pfSense has raised an alert stating that the ISC DHCP backend has reached end-of-life, and invited us to switch to a newer backend:
 
 <img alt="image" src="https://github.com/user-attachments/assets/0937201d-274a-4759-851a-abdd581f80f8" />
+
+## III. Proxmox
+
+### Installation and configuration
+
+1. Starting the `hyps0701` virtual machine:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-12-59-image.png)
+
+2. Targeted disk for the installation:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-14-59-image.png)
+
+3. Time zone and locale settings:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-16-17-image.png)
+
+4. Setting a user, password and contact mail address:
+   
+   User:
+   
+   ```
+   stu07
+   ```
+   
+   Password:
+   
+   *provided*
+   
+   Contact mail:
+   
+   ```
+   hyps0701.***********@simplelogin.com
+   ```
+
+5. IP addressing:
+   
+   The interface connected to stuMgm is `net0`, with the following MAC address: `BC:24:11:B9:1E:AF`.
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-31-38-image.png)
+   
+   Configuring the connectivity on the virtual machine:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-32-29-image.png)
+
+6. Successful installation:
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-36-01-image.png)
+
+### Connecting to the virtual machine
+
+To connect to this virtual machine, a web browser should be opened and needs to navigate to the following IP address:
+
+```
+172.31.80.7:8006
+```
+
+ℹ️ Please note that this address can only be reached from the jump server 2 RDP session.
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-13-10-39-11-image.png)
+
+Once presented with this form, the following credentials should be used:
+
+User:
+
+```
+root
+```
+
+Password:
+
+*provided* → The one configured during the installation
+
+Do not forget to select "Proxmox VE authentication server" instead of "Linux PAM standard authentication".
+
 
