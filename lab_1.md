@@ -296,7 +296,7 @@ Please not that we encountered a critical error here during our setup process. I
 
 Open a console session to the virtual machine (right-click to show the dropdown menu).
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-13-33-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/913e3c1f-14b7-40d1-885d-6ea5bcb369dd" />
 
 Once done, a console window will be shown to you. To login, the following credentials will work:
 
@@ -304,7 +304,7 @@ Once done, a console window will be shown to you. To login, the following creden
 
 - Password: *provided* (it is the password that was initially assigned for the user `stu07` but it did not work because of course)
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-15-22-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/bfd2a0ec-6f35-4b07-81bd-85cdd8505224" />
 
 ℹ️ The following commands were provided by Le Chat.
 
@@ -339,10 +339,10 @@ Once done, a console window will be shown to you. To login, the following creden
    pveum acl list
    ```
    
-   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-39-45-image.png)
+   <img alt="image" src="https://github.com/user-attachments/assets/405f8a93-eee7-462d-9518-8ae450a76567" />
 
 Great! You can now use the user and its credentials in the web interface. Open a browser, navigate to the IP address of the virtual machine and log in.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-44-21-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/117a2fa7-a412-4afc-aacf-7c47dad76c1e" />
 
 
