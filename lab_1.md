@@ -1,5 +1,7 @@
 # Admin_3 : Lab n°1
 
+⛔ AI slop: No generative artificial intelligence tools were used in the writing of this page, thank you.
+
 ## I. Connection to the infrastructure
 
 ### Connect to the Jump server 2
