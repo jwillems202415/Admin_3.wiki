@@ -290,16 +290,59 @@ To connect to this virtual machine, a web browser should be opened and needs to 
 
 Once presented with this form, the following credentials should be used:
 
-User:
+Please not that we encountered a critical error here during our setup process. Indeed, the user we had configurerd `stu07` is not working, we cannot use the web interface of this new virtual machine. Even today, we are unsure of the cause of this error, or even whether the person who configured the system hallucinated the request to create a non-root user. To solve this problem, we proceeded as follows:
 
-```
-root
-```
+#### Fixing the broken user
 
-Password:
+Open a console session to the virtual machine (right-click to show the dropdown menu).
 
-*provided* → The one configured during the installation
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-13-33-image.png)
 
-Do not forget to select "Proxmox VE authentication server" instead of "Linux PAM standard authentication".
+Once done, a console window will be shown to you. To login, the following credentials will work:
+
+- User: `root` (this is dangerous and not recommended, but here it is the only user that works)
+
+- Password: *provided* (it is the password that was initially assigned for the user `stu07` but it did not work because of course)
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-15-22-image.png)
+
+ℹ️ The following commands were provided by Le Chat.
+
+1. Enter the following command to create a new user:
+   
+   ```shell
+   pveum user add <username>@<realm>
+   ```
+   
+   In our case: `pveum user add stu07@pve`. `pve` is the Realm for local users.
+
+2. This command will set a new password for the created user:
+   
+   ```shell
+   pveum passwd <username>@<realm>
+   ```
+   
+   In our case, this command was entered: `pveum passwd stu07@pve`. You will be then prompted to enter a password for the user.
+
+3. Use the following command to assign a role to the user on a specific path (e.g., / for the entire system):
+   
+   ```shell
+   pveum aclmod / -user <username>@<realm> -role <role>
+   ```
+   
+   We entered this command for our user: `pveum aclmod / -user stu07@pve -role Administrator`.
+
+4. Check that the user was added and has the correct permissions:
+   
+   ```shell
+   pveum user list
+   pveum acl list
+   ```
+   
+   ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-39-45-image.png)
+
+Great! You can now use the user and its credentials in the web interface. Open a browser, navigate to the IP address of the virtual machine and log in.
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-10-20-15-44-21-image.png)
 
 
