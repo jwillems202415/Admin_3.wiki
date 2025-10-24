@@ -358,3 +358,5 @@ Go into the iso image section of your hypervisor by clicking localtorage -> ISO
 
 Download the Vm via the following link : https://cdimage.debian.org/debian-cd/current/amd64/iso-ce/debian-13.1.0-amd64-netinst.iso
 
+By entering the URL in the Download by URL tab, you should see the VM downloading herself into the hypervisor 
+<img width="1125" height="713" alt="image" src="https://github.com/user-attachments/assets/fdd91dc8-442b-4787-81bc-f966c582c44e" />
