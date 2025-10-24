@@ -364,3 +364,4 @@ By entering the URL in the Download by URL tab, you should see the VM downloadin
 To check if the infrastructure we just configure is working, create a Linux VLAN by going in the network tab of your hypervisor.
 Create a new Linux Vlan as follow : 
 <img width="845" height="421" alt="image" src="https://github.com/user-attachments/assets/6b559219-604a-4892-9e03-bd3879d2b079" />
+Be careful , the name of the vlan should match the name of the bridge you created before. In the exemple screenshot, mistake was made on the name, it is supposed to be : vmnets
