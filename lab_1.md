@@ -360,3 +360,7 @@ Download the Vm via the following link : https://cdimage.debian.org/debian-cd/cu
 
 By entering the URL in the Download by URL tab, you should see the VM downloading herself into the hypervisor 
 <img width="1125" height="713" alt="image" src="https://github.com/user-attachments/assets/fdd91dc8-442b-4787-81bc-f966c582c44e" />
+
+To check if the infrastructure we just configure is working, create a Linux VLAN by going in the network tab of your hypervisor.
+Create a new Linux Vlan as follow : 
+<img width="845" height="421" alt="image" src="https://github.com/user-attachments/assets/6b559219-604a-4892-9e03-bd3879d2b079" />
