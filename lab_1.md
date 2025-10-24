@@ -364,4 +364,19 @@ By entering the URL in the Download by URL tab, you should see the VM downloadin
 To check if the infrastructure we just configure is working, create a Linux VLAN by going in the network tab of your hypervisor.
 Create a new Linux Vlan as follow : 
 <img width="845" height="421" alt="image" src="https://github.com/user-attachments/assets/6b559219-604a-4892-9e03-bd3879d2b079" />
+
 Be careful , the name of the vlan should match the name of the bridge you created before. In the exemple screenshot, mistake was made on the name, it is supposed to be : vmnets
+
+
+Finally, lets set up a VM using the tools we set up before to see if everything is running accordingly and to check internet connectivity.
+Go to the ISO Images tab from before, Create a new VM following those steps : 
+
+<img width="1038" height="718" alt="image" src="https://github.com/user-attachments/assets/7d95cac4-12d8-4cea-ae60-dab1013151f1" />
+<img width="1052" height="757" alt="image" src="https://github.com/user-attachments/assets/8cb867c0-3cf4-46d8-989e-cfe2a0c20d23" />
+<img width="993" height="727" alt="image" src="https://github.com/user-attachments/assets/39351357-2d0a-49e2-b507-6e89f84858b8" />
+
+The important parameters to set for the VM are : 
+- OS : use the debian image we downloaded 
+- Disk : set BUS/Device on VirtIo Bloc and 8Go of storage 
+- Network : link it to vmnets and disable Firewall
+
