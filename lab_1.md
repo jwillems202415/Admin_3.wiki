@@ -347,4 +347,7 @@ Great! You can now use the user and its credentials in the web interface. Open a
 
 <img alt="image" src="https://github.com/user-attachments/assets/117a2fa7-a412-4afc-aacf-7c47dad76c1e" />
 
+Création d'un Linux Bridge vers StuVmNet via l'interface ens19
+<img width="997" height="507" alt="image" src="https://github.com/user-attachments/assets/ea2c04bc-7d10-43b5-986d-9ba3c1ec1703" />
+
 
