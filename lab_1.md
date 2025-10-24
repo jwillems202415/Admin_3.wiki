@@ -347,7 +347,9 @@ Great! You can now use the user and its credentials in the web interface. Open a
 
 <img alt="image" src="https://github.com/user-attachments/assets/117a2fa7-a412-4afc-aacf-7c47dad76c1e" />
 
-Création d'un Linux Bridge vers StuVmNet via l'interface ens19
+Creating a new Linux Bridge on int ens19 to join with StuVmNet
 <img width="997" height="507" alt="image" src="https://github.com/user-attachments/assets/ea2c04bc-7d10-43b5-986d-9ba3c1ec1703" />
 
+Going to HardDrive zone, into ZFS and putting both disks available in Mirror mode (raid1)
+<img width="995" height="371" alt="image" src="https://github.com/user-attachments/assets/c9887a8a-d367-4f78-af7d-b402e0248ecc" />
 
