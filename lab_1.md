@@ -380,6 +380,7 @@ The important parameters to set for the VM are :
 - OS : use the debian image we downloaded 
 - Disk : set BUS/Device on VirtIo Bloc and 8Go of storage 
 - Network : link it to vmnets and disable Firewall
+
 You should now have something similar to this summary :
 <img width="901" height="677" alt="image" src="https://github.com/user-attachments/assets/a0dd12a5-d1c6-47f4-97ec-b30fb3500940" />
 
