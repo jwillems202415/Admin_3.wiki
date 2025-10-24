@@ -353,3 +353,8 @@ Creating a new Linux Bridge on int ens19 to join with StuVmNet
 Going to HardDrive zone, into ZFS and putting both disks available in Mirror mode (raid1)
 <img width="995" height="371" alt="image" src="https://github.com/user-attachments/assets/c9887a8a-d367-4f78-af7d-b402e0248ecc" />
 
+Go into the iso image section of your hypervisor by clicking localtorage -> ISO
+<img width="930" height="371" alt="image" src="https://github.com/user-attachments/assets/6fb83fe8-81c9-4890-8687-9ec29fe8ed75" />
+
+Download the Vm via the following link : https://cdimage.debian.org/debian-cd/current/amd64/iso-ce/debian-13.1.0-amd64-netinst.iso
+
