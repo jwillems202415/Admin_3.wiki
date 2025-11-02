@@ -37,8 +37,6 @@ You should now be greeted with a RDP session, on a XFCE desktop, on the Jump ser
 
 ### Connect to the Proxmox manager
 
-ℹ️ You can only access this page when inside the EPHEC.
-
 ✔️ Open a web browser and go to:
 
 ```
