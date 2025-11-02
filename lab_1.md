@@ -349,22 +349,22 @@ Great! You can now use the user and its credentials in the web interface. Open a
 <img alt="image" src="https://github.com/user-attachments/assets/117a2fa7-a412-4afc-aacf-7c47dad76c1e" />
 
 Creating a new Linux Bridge on int ens19 to join with StuVmNet
-<img width="997" height="507" alt="image" src="https://github.com/user-attachments/assets/ea2c04bc-7d10-43b5-986d-9ba3c1ec1703" />
+<img alt="image" src="https://github.com/user-attachments/assets/ea2c04bc-7d10-43b5-986d-9ba3c1ec1703" />
 
 Going to HardDrive zone, into ZFS and putting both disks available in Mirror mode (raid1)
-<img width="995" height="371" alt="image" src="https://github.com/user-attachments/assets/c9887a8a-d367-4f78-af7d-b402e0248ecc" />
+<img alt="image" src="https://github.com/user-attachments/assets/c9887a8a-d367-4f78-af7d-b402e0248ecc" />
 
 Go into the iso image section of your hypervisor by clicking localtorage -> ISO
-<img width="930" height="371" alt="image" src="https://github.com/user-attachments/assets/6fb83fe8-81c9-4890-8687-9ec29fe8ed75" />
+<img alt="image" src="https://github.com/user-attachments/assets/6fb83fe8-81c9-4890-8687-9ec29fe8ed75" />
 
 Download the Vm via the following link : https://cdimage.debian.org/debian-cd/current/amd64/iso-ce/debian-13.1.0-amd64-netinst.iso
 
 By entering the URL in the Download by URL tab, you should see the VM downloading herself into the hypervisor 
-<img width="1125" height="713" alt="image" src="https://github.com/user-attachments/assets/fdd91dc8-442b-4787-81bc-f966c582c44e" />
+<img alt="image" src="https://github.com/user-attachments/assets/fdd91dc8-442b-4787-81bc-f966c582c44e" />
 
 To check if the infrastructure we just configure is working, create a Linux VLAN by going in the network tab of your hypervisor.
 Create a new Linux Vlan as follow : 
-<img width="845" height="421" alt="image" src="https://github.com/user-attachments/assets/6b559219-604a-4892-9e03-bd3879d2b079" />
+<img alt="image" src="https://github.com/user-attachments/assets/6b559219-604a-4892-9e03-bd3879d2b079" />
 
 Be careful , the name of the vlan should match the name of the bridge you created before. In the exemple screenshot, mistake was made on the name, it is supposed to be : vmnets
 
@@ -372,9 +372,9 @@ Be careful , the name of the vlan should match the name of the bridge you create
 Finally, lets set up a VM using the tools we set up before to see if everything is running accordingly and to check internet connectivity.
 Go to the ISO Images tab from before, Create a new VM following those steps : 
 
-<img width="1038" height="718" alt="image" src="https://github.com/user-attachments/assets/7d95cac4-12d8-4cea-ae60-dab1013151f1" />
-<img width="1052" height="757" alt="image" src="https://github.com/user-attachments/assets/8cb867c0-3cf4-46d8-989e-cfe2a0c20d23" />
-<img width="993" height="727" alt="image" src="https://github.com/user-attachments/assets/39351357-2d0a-49e2-b507-6e89f84858b8" />
+<img alt="image" src="https://github.com/user-attachments/assets/7d95cac4-12d8-4cea-ae60-dab1013151f1" />
+<img alt="image" src="https://github.com/user-attachments/assets/8cb867c0-3cf4-46d8-989e-cfe2a0c20d23" />
+<img alt="image" src="https://github.com/user-attachments/assets/39351357-2d0a-49e2-b507-6e89f84858b8" />
 
 The important parameters to set for the VM are : 
 - OS : use the debian image we downloaded 
@@ -382,5 +382,5 @@ The important parameters to set for the VM are :
 - Network : link it to vmnets and disable Firewall
 
 You should now have something similar to this summary :
-<img width="901" height="677" alt="image" src="https://github.com/user-attachments/assets/a0dd12a5-d1c6-47f4-97ec-b30fb3500940" />
+<img alt="image" src="https://github.com/user-attachments/assets/a0dd12a5-d1c6-47f4-97ec-b30fb3500940" />
 
