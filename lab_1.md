@@ -1,4 +1,3 @@
-
 # Admin_3 : Lab n°1
 
 ⛔ AI slop: No generative artificial intelligence tools were used in the writing of this page, thank you.
@@ -366,7 +365,6 @@ Create a new Linux Vlan as follow :
 
 Be careful , the name of the vlan should match the name of the bridge you created before. In the exemple screenshot, mistake was made on the name, it is supposed to be : vmnets
 
-
 Finally, lets set up a VM using the tools we set up before to see if everything is running accordingly and to check internet connectivity.
 Go to the ISO Images tab from before, Create a new VM following those steps : 
 
@@ -375,10 +373,10 @@ Go to the ISO Images tab from before, Create a new VM following those steps :
 <img alt="image" src="https://github.com/user-attachments/assets/39351357-2d0a-49e2-b507-6e89f84858b8" />
 
 The important parameters to set for the VM are : 
+
 - OS : use the debian image we downloaded 
 - Disk : set BUS/Device on VirtIo Bloc and 8Go of storage 
 - Network : link it to vmnets and disable Firewall
 
 You should now have something similar to this summary :
 <img alt="image" src="https://github.com/user-attachments/assets/a0dd12a5-d1c6-47f4-97ec-b30fb3500940" />
-
