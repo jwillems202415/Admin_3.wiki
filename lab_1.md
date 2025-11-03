@@ -29,7 +29,7 @@ Now we will connect to jump server 2 using RDP as we are group n7.
 
 - Password:
   
-  *provided*
+  *provided* → Password n°2
 
 You should now be greeted with a RDP session, on a XFCE desktop, on the Jump server 2.
 
