@@ -14,7 +14,7 @@ Why the rewrite?
 > 
 > I spent hours trying to solve the problem. At one point, it was like trying to reanimate a dead corpse. I decided to give up and restart from scratch, and reinstalled our nodes.
 > 
-> To do this, I had to use lab 1's documentation. I found it way too complicated and saturated and decided to rewrite it too.
+> To do this, I had to use lab 1's documentation. I found it way too complicated and saturated and decided to rewrite it too since I love pain.
 
 ## I. Setup of *fwns0701*
 
