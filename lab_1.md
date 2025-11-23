@@ -86,6 +86,8 @@ Why the rewrite?
 
 <img alt="image" src="https://github.com/user-attachments/assets/a109a240-be15-4ccf-ac78-735f02655495" />
 
+> Note: Do not forget to ENABLE the interface.
+
 #### 3.b. Creation of a new firewall rule
 
 ✅ Creation of a rule to allow trafic:
