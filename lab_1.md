@@ -8,9 +8,9 @@ Why the rewrite?
 
 > Lab 2 was broken, the whole infrastructure was not working as it should and errors everywhere.
 > 
-> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163722855645305/image.png?ex=69246f21&is=69231da1&hm=a5b8917df603dba1e50edef179cf369f0ca711e0cde60e87c1bc332cd5eec39f&)
+> <img alt="image" src="https://github.com/user-attachments/assets/105db6b9-8403-46b5-a5f0-f320c9c2f62b" />
 > 
-> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163976334217359/image.png?ex=69246f5e&is=69231dde&hm=934a39fa01b0b8ba087690d9d40aa20391a7c2118e78c77cdf5cee6b45ced7b2&)
+> <img alt="image" src="https://github.com/user-attachments/assets/930fc0b2-d69f-4e56-b93b-4dc28e2f6a96" />
 > 
 > I spent hours trying to solve the problem. At one point, it was like trying to reanimate a dead corpse. I decided to give up and restart from scratch, and reinstalled our nodes.
 > 
