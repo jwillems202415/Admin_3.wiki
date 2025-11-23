@@ -6,15 +6,15 @@ Author: Julien Willems
 
 Why the rewrite?
 
-> Lab 2 was broken, the whole infrastructure was not working as it should and errors everywhere.
+> Lab 2 was broken, the whole infrastructure was not working as it should and errors were everywhere.
 > 
-> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163722855645305/image.png?ex=69246f21&is=69231da1&hm=a5b8917df603dba1e50edef179cf369f0ca711e0cde60e87c1bc332cd5eec39f&)
+> <img alt="image" src="https://github.com/user-attachments/assets/105db6b9-8403-46b5-a5f0-f320c9c2f62b" />
 > 
-> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163976334217359/image.png?ex=69246f5e&is=69231dde&hm=934a39fa01b0b8ba087690d9d40aa20391a7c2118e78c77cdf5cee6b45ced7b2&)
+> <img alt="image" src="https://github.com/user-attachments/assets/930fc0b2-d69f-4e56-b93b-4dc28e2f6a96" />
 > 
 > I spent hours trying to solve the problem. At one point, it was like trying to reanimate a dead corpse. I decided to give up and restart from scratch, and reinstalled our nodes.
 > 
-> To do this, I had to use lab 1's documentation. I found it way too complicated and saturated and decided to rewrite it too.
+> To do this, I had to use lab 1's documentation. I found it way too complicated and saturated and decided to rewrite it too since I love pain.
 
 ## I. Setup of *fwns0701*
 
@@ -86,11 +86,15 @@ Why the rewrite?
 
 <img alt="image" src="https://github.com/user-attachments/assets/a109a240-be15-4ccf-ac78-735f02655495" />
 
+> Note: Do not forget to ENABLE the interface.
+
 #### 3.b. Creation of a new firewall rule
 
 ✅ Creation of a rule to allow trafic:
 
 <img alt="image" src="https://github.com/user-attachments/assets/058dbeb1-d3cd-4a0d-9dd8-c9b77fcdd58a" />
+
+> Note: Do not forget to set the correct subnet mask and to allow any protocol (not just TCP).
 
 #### 3.c. Connectivity testing
 
