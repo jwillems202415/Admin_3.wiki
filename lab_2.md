@@ -1,26 +1,30 @@
 # Lab 2 : Clustering
 
+Author: Julien Willems
+
+> ⛔ AI slop: No AI was used in the writing of this page.
+
 ## I. Setup of the prerequisites
 
 ✅ Setup of a second virtual machine:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-02-07-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/7812d5f0-74f5-4ffa-abbe-2311e09403ae" />
 
 ✅ Setup of a second Promox
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-19-31-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/277a7a17-1cf8-44c4-99ad-7dbf60e241d8" />
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-20-17-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/f60a08e4-0a02-4e37-b528-f78582e6d396" />
 
 ✅ Set up of the free and community-driven repositories instead of the paid ones:
 
 - ✅ On *hyps0701*:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-22-03-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/50ae3de5-59cb-4db5-a247-5a90daeaa472" />  
 
 - ✅ On *hyps0702*:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-23-50-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/29c35e66-9591-4c11-972a-2a2e01cd37c0" />
 
 ## II. Creation of three new Linux bridges on each hypervisor
 
@@ -54,7 +58,7 @@
 
 - ✅ *vmNet* (now called *vmnets*), without IP address, associated with the interface *ens19*.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-36-15-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/5fc8054a-0e18-42c6-9c8c-d0bd810c6b16" />
 
 #### Setup on *hyps0702*
 
@@ -66,27 +70,27 @@
 
 - ✅ *vmNet* (now called *vmnets*), without IP address, associated with the interface *ens19*.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-20-48-50-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/495c4181-3d92-40cc-918c-800ff2af522f" />
 
 ## III. Configuring *cluster-07*
 
 ✅ Creation of *cluster-07*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-08-33-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/7d5197ed-3ad0-431a-9602-2b61bcfefaf2" />
 
 > 🚨 WARNING: Gathering the Join information will give us the IP address on the wrong network:
 > 
-> ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-10-09-image.png)
+> <img alt="image" src="https://github.com/user-attachments/assets/a3d33d73-c766-47c4-ba0b-06e2bc6ee95d" />
 > 
 > Why is that? → In lab 1, section II.1, we gave Proxmox a hostname and an IP address:
 > 
-> ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-11-54-image.png)
+> <img alt="image" src="https://github.com/user-attachments/assets/947a54aa-d568-401b-8d62-0598e11311e9" />
 > 
 > This means this hostname resolves to this IP and vice versa. Nice --not! When Proxmox gathers the join information, it translates its own hostname into an IP, and bad luck, in our case, it's the wrong one.
 > 
 > 🚧 New content of the `/etc/hosts` file to solve the issue:
 > 
-> ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-21-57-image.png)
+> <img alt="image" src="https://github.com/user-attachments/assets/1194f26b-1b60-4936-bac3-617cbd05af24" />
 > 
 > (The previous IP address was removed in favor of this one)
 > 
@@ -94,13 +98,13 @@
 
 ✅ Retrieval of the Join Information
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-26-40-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/540ab460-1ba4-42b9-8cce-0234bde264a1" />
 
 > (Yay, it's using the good IP address!)
 
 ✅ Connection of *hyps0702* to *cluster-07*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-37-14-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/f280a2d1-c2cb-48b2-b0f9-d4f268168448" />
 
 ## IV. Configuring the SAN
 
@@ -112,9 +116,9 @@
 
 3. ✅ Target chosen corresponding to group 7.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-52-26-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/df66b9d6-ec6d-4820-949b-89f3b922567b" />
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-43-55-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/78fa6660-283d-4542-b7a2-c0c231f4d430" />
 
 ✅ Creation of the new LVM:
 
@@ -126,7 +130,7 @@
 
 4. ✅ Nodes set to "All".
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-21-55-32-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/8d7bca71-b5d2-42b7-b496-46192304f873" />
 
 ## V. Validation
 
@@ -137,12 +141,12 @@
 
 ✅ Machines can ping each other: (*deb1* to *deb2*)
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-22-06-16-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/2738999c-1f68-4c0a-9ab6-a70a1cd50c22" />
 
 ✅ Migration of one VM to the other node:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-22-13-47-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/f6b337b7-5c27-409f-8d6a-cb65dc7bd458" />
 
 ✅ Machines can still ping each other:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-22-14-12-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/6a51ea18-3f83-4b74-80a1-e8ad4a6dfc6b" />
