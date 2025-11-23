@@ -1,5 +1,21 @@
 # Lab 1 Remake
 
+Author: Julien Willems
+
+> ⛔ AI slop: No AI was used in the writing of this page.
+
+Why the rewrite?
+
+> Lab 2 was broken, the whole infrastructure was not working as it should and errors everywhere.
+> 
+> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163722855645305/image.png?ex=69246f21&is=69231da1&hm=a5b8917df603dba1e50edef179cf369f0ca711e0cde60e87c1bc332cd5eec39f&)
+> 
+> ![](https://cdn.discordapp.com/attachments/1422215379941326882/1442163976334217359/image.png?ex=69246f5e&is=69231dde&hm=934a39fa01b0b8ba087690d9d40aa20391a7c2118e78c77cdf5cee6b45ced7b2&)
+> 
+> I spent hours trying to solve the problem. At one point, it was like trying to reanimate a dead corpse. I decided to give up and restart from scratch, and reinstalled our nodes.
+> 
+> To do this, I had to use lab 1's documentation. I found it way too complicated and saturated and decided to rewrite it too.
+
 ## I. Setup of *fwns0701*
 
 ✅ Identification of the MAC address connected to the stuWan bridge:
