@@ -94,6 +94,8 @@ Why the rewrite?
 
 <img alt="image" src="https://github.com/user-attachments/assets/058dbeb1-d3cd-4a0d-9dd8-c9b77fcdd58a" />
 
+> Note: Do not forget to set the correct subnet mask and to allow any protocol (not just TCP).
+
 #### 3.c. Connectivity testing
 
 ✅ Reaching the management IP from the jump server:
