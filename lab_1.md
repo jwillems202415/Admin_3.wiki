@@ -4,13 +4,13 @@
 
 ✅ Identification of the MAC address connected to the stuWan bridge:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-08-39-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/c89e3b34-b92c-4436-b1a4-52946b74fb07" />
 
 ### 1. Installation of pfSense
 
 ✅ Selection of the right interface, connected to stuWan, as WAN interface:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-11-15-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/99a45e68-d4f1-4e7d-8229-c15ab0be9382" />
 
 ✅ Configuration of the WAN interface:
 
@@ -20,11 +20,11 @@
 
 3. ✅ Set of `172.31.90.254` as DNS server.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-14-59-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/74a14c1a-c1bf-4113-930b-3a8b4424ad16" />
 
 ✅ Successful installation of pfSense:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-20-37-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b89869e3-01e2-4d7d-b7b9-6441a93b1166" />
 
 ### 2. Configuration of the interfaces
 
@@ -36,21 +36,21 @@
 
 3. ✅ Remaining interface as OPT1 interface.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-22-49-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/8d806f0f-deca-4dee-8454-d614f9286d74" />
 
 ✅ Assignment of IP addresses to the interfaces:
 
 - ✅ `172.31.90.7/24` as IP address for the WAN interface (vtnet0):
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-24-08-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/eb620aca-e12c-4da4-8192-69a57559fd51" />
 
 - ✅ `172.31.80.27/24` as IP address for the LAN interface (vtnet1):
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-25-14-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/8b9d3598-8cbe-4759-8145-91ec3c673e5a" />
 
 ✅ Successful connection to the GUI from a web browser navigating to `172.31.80.27`:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-26-09-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/110795e2-4f48-4546-a1dc-8926de5966ed" />
 
 ### 3. Configuration of basic connectivity
 
@@ -58,33 +58,33 @@
 
 ✅ Creation of a new VLAN `70`:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-31-56-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/d757c7e5-0a30-49e4-a74e-212e318d2686" />
 
 ✅ Attachment of VLAN 70 to VMnet (interface OPT1) and assignment to a new interface:
 
 > Totally not confusing at all 👍
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-34-40-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/125897d6-ec2a-41f5-a6ed-b5f91763e436" />
 
 ✅ Assigning the IP address ``10.7.0.254/24`` to the new interface:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-36-41-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/a109a240-be15-4ccf-ac78-735f02655495" />
 
 #### 3.b. Creation of a new firewall rule
 
 ✅ Creation of a rule to allow trafic:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-38-09-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/058dbeb1-d3cd-4a0d-9dd8-c9b77fcdd58a" />
 
 #### 3.c. Connectivity testing
 
 ✅ Reaching the management IP from the jump server:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-40-35-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/e307474d-b632-4d52-bd5c-143dcce8f883" />
 
 ✅ Reaching the internet:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-40-44-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/ab471cf4-57be-4c47-9ab7-f35ec50ebce2" />
 
 ✅ Validation of the VLAN configuration:
 
@@ -94,7 +94,7 @@
 
 ✅ Creation of a DHCP service:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-41-27-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/75b14462-00fd-4622-a70a-0f7a074a37f6" />
 
 ## II. Setup of *hyps0701*
 
@@ -102,7 +102,7 @@
 
 ✅ Choice of the 8GB disks as target for the installation:
 
-![image](https://private-user-images.githubusercontent.com/187996006/500423945-ac5de09e-902e-4ec4-bf2b-44371da42a45.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjM5MTI0MTQsIm5iZiI6MTc2MzkxMjExNCwicGF0aCI6Ii8xODc5OTYwMDYvNTAwNDIzOTQ1LWFjNWRlMDllLTkwMmUtNGVjNC1iZjJiLTQ0MzcxZGE0MmE0NS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMTIzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTEyM1QxNTM1MTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZmVlOTEyZTc4MWE1MTFkMmU2ODI5YzFkODYzMWU5MjgzNjA0N2ZhODAwMjYxZGZlZDU4NzNjMDQyZTI4ZGYyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.A4YdaLlSP_FCKe6DItSESTg7PAVM_tde42kDmDpWI3E)
+<img alt="image" src="https://github.com/user-attachments/assets/7a369ddc-65e5-4462-8cc9-fbbbc2af7483" />
 
 ✅ Configuration of the network connection:
 
@@ -116,35 +116,35 @@
 
 5. ✅ Choosing the correct interface, connected to the stuMgm bridge.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-42-27-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/82d1d4f1-eaa3-477a-9e32-a352c7f88123" />
 
 ✅ Successful boot and access from a web browser to the new machine:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-44-29-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/fe9a44c3-a769-4801-956f-a580a116a0ef" />
 
 ### 2. Configuration
 
 ✅ Creation of a new Linux Bridge called vmnets:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-33-26-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/f0a694f9-22eb-4c92-89f4-c5c2579ef57d" />
 
 ✅ Creation of a new ZFS storage:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-32-37-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/13d1e2a0-5214-4443-bc37-f913c5c639bc" />
 
 ✅ Download and setup of an OS image for future virtual machines:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-47-59-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/4e4a0363-ae1c-4cba-8596-b0bc0f0e4343" />
 
 ### 3. Validation of the configuration
 
 ✅ Creation of a new VLAN *vmnets.70*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-50-26-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/004583b1-1a02-4f38-9f65-455f10528390" />
 
 ✅ Pinging of `10.7.0.254` from an *hyps0701* shell to test connectivity:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-53-19-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/d4389d70-ab5b-4c80-9a88-24356e30e4ea" />
 
 ## III. Deployment of a first virtual machine in *hyps0701*
 
@@ -158,12 +158,12 @@
 
 4. ✅ Firewall disabled for the network and VLAN tag value set at 70.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-16-57-38-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b0e6abcc-d03a-4402-905b-f16b63231bf1" />
 
 ✅ Successful boot and login into the new *deb1* virtual machine:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-16-18-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/9a64a888-60aa-40ae-ae9c-2d49282d09d1" />
 
 ✅ Working connectivity for *deb1*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-23-17-17-28-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/d24dba5c-c6ec-48ca-84b5-56e06203d9bb" />
