@@ -6,7 +6,7 @@ Author: Julien Willems
 
 Why the rewrite?
 
-> Lab 2 was broken, the whole infrastructure was not working as it should and errors everywhere.
+> Lab 2 was broken, the whole infrastructure was not working as it should and errors were everywhere.
 > 
 > <img alt="image" src="https://github.com/user-attachments/assets/105db6b9-8403-46b5-a5f0-f320c9c2f62b" />
 > 
