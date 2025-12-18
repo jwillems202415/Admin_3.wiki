@@ -114,17 +114,17 @@ Done.
 
 ✅ Set up NTP settings
 
-![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-21-41-image.png?msec=1766074901177)
+<img alt="image" src="https://github.com/user-attachments/assets/e515dc9e-d967-4909-9975-33a653199eb8" />
 
 ❎ Set up a password policy
 
-![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-23-30-image.png?msec=1766075010795)
+<img alt="image" src="https://github.com/user-attachments/assets/df151113-ac4c-4f74-b5ca-bcc18a791896" />
 
 I am too lazy to do it because of how painful the connection to the infrastructure is today, but this is where this policy has to be configured.
 
 ✅ Allow RDP connections from all members in the *students* group
 
-![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-26-49-image.png?msec=1766075209261)
+<img alt="image" src="https://github.com/user-attachments/assets/e8c7f6ae-6251-4f78-b4fc-d632032564b6" />
 
 Sorry not sorry but the students group is not showing and I am fed up with this. But basically you'd have to select the group, right-click, click new then navigate througout all the menus to add a policy that would allow RDP.
 
