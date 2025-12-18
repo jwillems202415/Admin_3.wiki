@@ -79,3 +79,54 @@ winclient → `h01r0702`
 ✅ Installation and configuration seem ok:
 
 ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-13-28-21-image.png)
+
+## IV. Managing Active Directory (AD) with the Active Directory Users and Computer (ADUC) Console
+
+✅ Creation of three new OU called *OU_Users* (because "users" is already taken and cannot be removed), *OU_Groups* and *OU_Computers*:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-15-58-23-image.png)
+
+✅ Creation of a new user *Bastien Chevillard* in *OU_Users*:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-07-36-image.png)
+
+✅ Creation of a new *students* group in *OU_Groups*:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-17-10-image.png)
+
+✅ Addition of the new user to the *students* group:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-16-19-image.png)
+
+✅ Setting up of the server as DNS server on the client:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-30-01-image.png)
+
+✅ Joining the domain from the client:
+
+Done.
+
+✅ Connection to the new user from the client:
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-50-59-image.png)
+
+## V. Domain management
+
+- Set up NTP settings
+
+- Set up a password policy
+
+- Allow RDP connections from all members in the *students* group
+
+## VI. Questions
+
+*What does the acronym "fsmo" stand for in this course? Briefly explain the
+associated concept.*
+
+*What is a GPO? What is it for?*
+
+*In User Groups, what is the difference between a Security Group and a Distribution
+Group? What are the possible scopes of a Security Group and what does each
+scope mean?*
+
+I just want to point out that this laboratory was one of the most painful and unpleasant experiences I ever had at school. The infrastructructure we had to work on was extremely unreliable. It took ages to complete this work because most of the time, when I tried to get the work done, the infrastructure was either faulty, or the jump server could not be reached, even within the school, or when it did work, the connection was extremely unstable and it kept crashing all the time. It really crippled my will to retry again the next time. I really hated every second of this laboratory 👎
