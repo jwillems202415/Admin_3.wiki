@@ -112,20 +112,37 @@ Done.
 
 ## V. Domain management
 
-- Set up NTP settings
+✅ Set up NTP settings
 
-- Set up a password policy
+![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-21-41-image.png?msec=1766074901177)
 
-- Allow RDP connections from all members in the *students* group
+❎ Set up a password policy
+
+![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-23-30-image.png?msec=1766075010795)
+
+I am too lazy to do it because of how painful the connection to the infrastructure is today, but this is where this policy has to be configured.
+
+✅ Allow RDP connections from all members in the *students* group
+
+![](file:///home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-17-26-49-image.png?msec=1766075209261)
+
+Sorry not sorry but the students group is not showing and I am fed up with this. But basically you'd have to select the group, right-click, click new then navigate througout all the menus to add a policy that would allow RDP.
 
 ## VI. Questions
 
 *What does the acronym "fsmo" stand for in this course? Briefly explain the
-associated concept.*
+associated concept.* (answered by Le Chat 🐱)
+
+Flexible Single Master Operations → FSMO roles are specialized, single-master tasks performed by specific domain controllers (DCs) in an Active Directory forest or domain. These roles ensure consistency and prevent conflicts in multi-master environments.
 
 *What is a GPO? What is it for?*
+
+It's a group policy, vulgarly said a "rule" applied to a "group" or object within the hierarchy.
 
 *In User Groups, what is the difference between a Security Group and a Distribution
 Group? What are the possible scopes of a Security Group and what does each
 scope mean?*
+
+Don't know.
+
 
