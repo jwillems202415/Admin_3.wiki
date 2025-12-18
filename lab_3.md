@@ -6,13 +6,13 @@
 
 ✅ Removal of ZFS storage:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-24-11-22-37-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b64b79ca-3250-46e5-ba2d-dcc2f6d404f0" />
 
 ✅ Creation of a new directory space:
 
 - ✅ Creation of a directory on the hypervisor *hyps0701* itself;
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-24-12-53-44-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/e9abd734-fa05-49e1-aaa0-e6accb205a54" />
 
 - ❓ Creation of a directory at the datacenter level. ⇒ Lacks detail!
 
@@ -20,15 +20,15 @@
 
 ✅ Downloading Windows server on the directory we created on *hyps0701*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-24-13-56-35-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/2bc6a5a3-a210-44b0-94c9-06e612a40a39" />
 
 ✅ Downloading virtIO drivers for Windows:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-24-15-32-42-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/0a638c67-1038-4229-8f6d-02065537fbcb" />
 
 ✅ Creation of two virtual machines, each of 20GB size:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-11-28-11-59-00-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/a56f4a77-3f43-42e6-abfb-b6fb9de80891" />
 
 ✅ Assigning each machine in a separate subnet:
 
@@ -54,53 +54,53 @@ winclient → `h01r0702`
 
 - winserver to h01r0701:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-12-37-41-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/4c6c33ce-e5c9-4366-9a3e-b71cb125c614" />
 
 - winclient to h01r0702:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-12-38-26-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/c5e86d13-a984-4777-ae2b-a6bea8000624" />
 
 ✅ Setting the correct time zone in *Control Panel* on both VMS:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-12-51-13-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/3b0330e5-bc64-4365-8aca-399fec4df64d" />
 
 ✅ Giving the IP address `10.7.0.10/24` to the server:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-12-49-43-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/2280b71b-1ea1-4755-bd50-3c8c88f88b51" />
 
 ✅ Configuring roles and services:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-13-02-21-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b6c0685e-bbec-4387-9212-409de5998dd4" />
 
 ✅ Giving the server the `g07_hyps0701.lab` TLD:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-13-13-42-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/2963723e-96a4-4139-a44b-cacb89f97517" />
 
 ✅ Installation and configuration seem ok:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-10-13-28-21-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/9a45e683-75ed-4fc1-8a04-a0aebdfcff01" />
 
 ## IV. Managing Active Directory (AD) with the Active Directory Users and Computer (ADUC) Console
 
 ✅ Creation of three new OU called *OU_Users* (because "users" is already taken and cannot be removed), *OU_Groups* and *OU_Computers*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-15-58-23-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b5d68e31-24ef-4d15-aa74-b5b7cb638879" />
 
 ✅ Creation of a new user *Bastien Chevillard* in *OU_Users*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-07-36-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/76b5b795-22f2-40f4-ae7d-7aff1e0bfdbd" />
 
 ✅ Creation of a new *students* group in *OU_Groups*:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-17-10-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/de1694db-dba5-407f-9e96-7f5abb878bd0" />
 
 ✅ Addition of the new user to the *students* group:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-16-19-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/ddd36b1c-2768-4e42-9cd5-99b3d2ab25e9" />
 
 ✅ Setting up of the server as DNS server on the client:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-30-01-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/bc5eb80b-f210-45ae-a798-121b9f884ed5" />
 
 ✅ Joining the domain from the client:
 
@@ -108,7 +108,7 @@ Done.
 
 ✅ Connection to the new user from the client:
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-18-16-50-59-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/8653a2ef-a9cc-4ae1-83ee-2e2ab9a01895" />
 
 ## V. Domain management
 
@@ -129,4 +129,3 @@ associated concept.*
 Group? What are the possible scopes of a Security Group and what does each
 scope mean?*
 
-I just want to point out that this laboratory was one of the most painful and unpleasant experiences I ever had at school. The infrastructructure we had to work on was extremely unreliable. It took ages to complete this work because most of the time, when I tried to get the work done, the infrastructure was either faulty, or the jump server could not be reached, even within the school, or when it did work, the connection was extremely unstable and it kept crashing all the time. It really crippled my will to retry again the next time. I really hated every second of this laboratory 👎
