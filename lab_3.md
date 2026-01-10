@@ -144,5 +144,3 @@ Group? What are the possible scopes of a Security Group and what does each
 scope mean?*
 
 Don't know.
-
-
