@@ -18,7 +18,7 @@ The new machines are *dc0701*, *dc0702* and *wc0701*.
 
 - The success of the operation was verified when checking whether dc0702 was present in the domain controlers panel.
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-34-23-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/c615106e-1a0a-4324-ab88-3472b27aa68a" />
 
 ## II. Failure tests
 
@@ -30,15 +30,15 @@ dc0701 currently holds all FSMO roles. This is very bad because if this latter f
 netdom query fsmo
 ```
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-37-31-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/410edde0-5040-408a-b5f7-0f2abe286b7d" />
 
 - dc0701 was shut down. We then tried to perform an operation using ADSI Edit tied to the Schema Master role:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-40-31-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/f95d2b1e-ff35-4f97-90fa-b69d71a49fa5" />  
 
 - The following error showed up:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-42-16-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/e49fc895-c46f-462a-8fb9-faae25059240" />
 
 ### Domain Naming Master
 
@@ -46,11 +46,11 @@ dc0701 is still shut down, so any operation tied to the D.N.M. role (that dc0701
 
 - Opening the Active Directory Domains and Trust console alredy showed an error:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-47-17-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/5f4a50b9-3757-45e0-943d-29ec08725b51" />
 
 - Trying to reach the Operation Master within the console showed another error:
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-48-07-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/eb7cba2a-03a3-4652-99d1-76dcbeb1fb20" />
 
 ### RID Master
 
@@ -60,7 +60,7 @@ This test did not fail despite dc0701 being down because each DC has its own RID
 
 dc0701 remains unavailable. For this test, the *Active Directory Users and Computers* console was opened. We tried to edit, remove or add GPOs, but an error kept appearing stating that the DC holding the PDC role is unavailable.
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-10-17-54-39-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/127fa10a-754a-4fc7-82d8-a97b6cdf37d2" />
 
 ### Infrastructure Master
 
