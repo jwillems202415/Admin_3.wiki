@@ -8,6 +8,8 @@ The new domain is called *group07.lab*.
 
 The new machines are *dc0701*, *dc0702* and *wc0701*.
 
+<img alt="image" src="https://github.com/user-attachments/assets/d17c1eea-4223-4608-86d8-0e6250308f9d" />
+
 ---
 
 ## I. Deploying a second domain controler
