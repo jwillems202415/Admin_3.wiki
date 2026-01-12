@@ -8,7 +8,7 @@ Author : Julien Willems
 
 - This Debian image was downloaded in the storage we previously created to store Windows Server 25's ISO file and VirtIO Drivers ;
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-12-15-58-41-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/52bf4c13-5f92-463f-98e0-4a6b532804ed" />
 
 - Creation of a new virtual machine ms0701 using the Debian operation system ;
 
@@ -18,7 +18,7 @@ Author : Julien Willems
 
 - Docker was installed on this host following [this tutorial](https://docs.docker.com/engine/install/debian/).
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-12-16-50-47-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/4dc29c46-7a7d-4f2a-afc2-a74f72f87eda" />
 
 ## II. Installation of LibreNMS on ms0701
 
@@ -42,7 +42,7 @@ Author : Julien Willems
 
 - Using a browser, we navigated to `localhost:8000` and set up an administrator user ;
   
-  ![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-12-18-10-35-image.png)
+  <img alt="image" src="https://github.com/user-attachments/assets/c2592424-b8bf-457a-877f-1f96e91188a0" />
 
 ## III. Setting up the Proxmox nodes
 
@@ -68,6 +68,6 @@ Author : Julien Willems
 
 ## IV. Adding the nodes into LibreNMS
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2026-01-12-18-34-00-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/73005dbb-2c7d-4eb6-9b6b-43516c6a829f" />
 
 
