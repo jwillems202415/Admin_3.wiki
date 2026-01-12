@@ -1,4 +1,8 @@
-# Lab 4
+# Laboratory 4 : Active Directory & FSMO
+
+Author : Julien Willems
+
+---
 
 For lab 4, I had once again to redo everything from scratch.
 

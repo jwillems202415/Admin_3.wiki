@@ -1,5 +1,9 @@
 # Lab 3 : Active Directory
 
+Author : Julien Willems
+
+---
+
 ## I. Cleanup
 
 ✅ Empyting the local storage (at least, as muc as possible);
